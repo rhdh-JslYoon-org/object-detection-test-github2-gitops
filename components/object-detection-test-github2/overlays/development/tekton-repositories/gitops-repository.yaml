@@ -1,0 +1,6 @@
+apiVersion: "pipelinesascode.tekton.dev/v1alpha1"
+kind: Repository
+metadata:
+  name: object-detection-test-github2-gitops-repository
+spec:
+  url: https://github.com/rhdh-JslYoon-org/object-detection-test-github2-gitops
